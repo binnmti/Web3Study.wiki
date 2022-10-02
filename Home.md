@@ -1,5 +1,37 @@
 # Second Step
 ----
+22/10/02
+
+- Ethereumとは
+  - ether 内部通貨
+  - アカウント
+    - 20Byteのアドレス
+    - 4つのフィールド
+      - nonce トランザクション数
+      - ether balance ether量
+      - contract code コンストラクトコード
+      - storage 任意のデータ
+    - フィールドのデータはアカウント間のトランザクションで変化
+    - ２つのタイプ
+      - EOA(Externally Owned Accunt)
+      - Contract  
+    - EOAはユーザーによりコントロールされるアカウント
+    - Contractは、EOAはトランザクションを介して生成。自動。
+  - トランザクション
+    - EOAがトランザクションを生成し、それをEthereumネットワークに送信する
+    - 採掘者は受信したトランザクションの正当性をチェックする
+    - 問題なければトランザクションの内容によって変化したアカウントの状態をブロックチェーンに埋め込む
+    - 情報
+      - ether送信額
+      - 相手先アドレス
+      - 送信アカウント署名
+      - 任意データ
+      - STARTGAS値、GASPRICE値
+    - 最初の３つはデジタル署名
+    - 任意データはトランザクションの相手先がContractの場合にコンストラクトコードに引き渡すデータ
+    - 最後の２つは手数料
+
+----
 22/09/29
 
 -[【Ethereum】GethプライベートネットワークとMetaMaskを連携する方法を解説](https://mo-gu-mo-gu.com/geth-private-network-metamask-integration/)
