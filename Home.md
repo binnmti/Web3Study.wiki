@@ -1,5 +1,9 @@
 # Second Step
 ----
+22/10/04
+
+https://stackoverflow.com/questions/41838955/c-sharp-interacting-with-cli-process-standard-input-not-working
+----
 22/10/02
 
 - Ethereumとは
