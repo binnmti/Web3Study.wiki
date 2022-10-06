@@ -1,5 +1,9 @@
 # Second Step
 
+22/10/06
+[Geth (Go Ethereum) API 変更点](https://www.webcyou.com/?p=11104)
+
+----
 22/10/05
 
 [非同期外部プロセス起動で標準出力を受け取る際の注意点](https://qiita.com/skitoy4321/items/10c47eea93e5c6145d48)
